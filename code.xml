@@ -11,7 +11,7 @@
     <dateTimeUpload></dateTimeUpload>
     <description>This is a new Dog Os system!</description>
     <deviceName>ASUS_AI2401_D</deviceName>
-    <gitRemoteUrl></gitRemoteUrl>
+    <gitRemoteUrl>https://github.com/platon-games/New-dog-os.git</gitRemoteUrl>
     <isCastProject>false</isCastProject>
     <landscapeMode>false</landscapeMode>
     <listeningLanguageTag></listeningLanguageTag>
